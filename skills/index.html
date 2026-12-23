@@ -1,385 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; font-src 'self' https://cdnjs.cloudflare.com data:; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://www.googleapis.com https://apis.google.com https://cdnjs.cloudflare.com; script-src-attr 'none'; connect-src 'self' https://www.gstatic.com https://*.googleapis.com https://*.firebaseio.com https://www.googleapis.com; frame-src 'self' https://*.firebaseapp.com https://*.google.com https://accounts.google.com;">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Skills - Dominic Martinez's professional expertise in photography, cinematography, and digital production">
-  <meta name="keywords" content="skills, photography, cinematography, Adobe Creative Suite, video production">
-  <title>Skills - Dominic Martinez | Photographer & Cinematographer</title>
-  <link rel="icon" type="image/x-icon" href="../image/Headshot.jpg">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-  <link rel="stylesheet" href="../styles.css">
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Skills — Dominic Martinez, based in Myrtle Beach, SC." />
+  <meta name="author" content="Dominic Martinez" />
+  <meta property="og:title" content="Skills | Dominic Martinez" />
+  <meta property="og:description" content="Skills — Dominic Martinez, based in Myrtle Beach, SC." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://itwasdom.com/image/Headshot.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Skills | Dominic Martinez</title>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <!-- Header Navigation -->
-  <header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
     <div class="container">
-      <div class="logo"><a href="../index.html" style="text-decoration: none; color: inherit;">Dominic Martinez</a></div>
-      <nav>
+      <a class="brand" href="/">itwasdom</a>
+      <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="../about/index.html">About</a></li>
-          <li><a href="../experience/index.html">Experience</a></li>
-          <li><a href="./index.html">Skills</a></li>
-          <li><a href="../portfolio/index.html">Portfolio</a></li>
-          <li><a href="../connect/index.html">Connect</a></li>
-          <li class="auth-nav-item">
-            <a id="authNavBtn" href="../user/login.html" class="login-nav-btn">Login / Sign Up</a>
-            <div id="authDropdown" class="auth-dropdown">
-              <a id="authDashboardLink" href="../user/dashboard.html">My Dashboard</a>
-              <a href="#" id="authLogoutBtn">Logout</a>
-            </div>
-          </li>
+          <li><a href="/#work">Work</a></li>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a class="nav-ig" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">@itwasdom ↗</a></li>
         </ul>
       </nav>
     </div>
   </header>
+  <main id="main">
 
-  <!-- Page Title Section -->
-  <section class="page-hero">
-    <div class="page-hero-content">
-      <h1 id="skillsHeroTitle">Skills</h1>
-      <p id="skillsHeroSubtitle">Professional Expertise &amp; Technical Proficiency</p>
-    </div>
-  </section>
-
-  <!-- Skills Content Section -->
-  <section class="content-section">
-    <div class="container">
-      <div class="skills-container">
-        <div class="skill-section">
-          <h2><i class="fas fa-camera"></i> Photography & Videography</h2>
-          <ul class="skills-list" id="skillsListPhotography">
-            <li>Photography - 8 years experience</li>
-            <li>Filming - 7 years experience</li>
-            <li>Video Production - 6 years experience</li>
-            <li>Cinematography - Professional expertise</li>
-            <li>Lighting & Composition - Advanced techniques</li>
-            <li>Visual Storytelling - Creative direction</li>
-          </ul>
-        </div>
-
-        <div class="skill-section">
-          <h2><i class="fas fa-film"></i> Video Editing & Post-Production</h2>
-          <ul class="skills-list" id="skillsListEditing">
-            <li>Video Editing - 6 years experience</li>
-            <li>Adobe Premiere Pro - 6 years experience</li>
-            <li>Color Grading - Professional-level expertise</li>
-            <li>Audio Mixing & Synchronization - Advanced proficiency</li>
-            <li>Motion Graphics - Creative compositions</li>
-            <li>Post-Production Workflow - Streamlined processes</li>
-          </ul>
-        </div>
-
-        <div class="skill-section">
-          <h2><i class="fas fa-palette"></i> Creative Software Suite</h2>
-          <ul class="skills-list" id="skillsListSoftware">
-            <li>Adobe After Effects - 2 years experience</li>
-            <li>Adobe Lightroom - 6 years experience</li>
-            <li>Adobe Photoshop - 6 years experience</li>
-            <li>Digital Asset Management - Organizational expertise</li>
-            <li>RAW Image Processing - Advanced techniques</li>
-            <li>Batch Operations - Workflow optimization</li>
-          </ul>
-        </div>
-
-        <div class="skill-section">
-          <h2><i class="fas fa-paint-brush"></i> Graphic Design & Visual Content</h2>
-          <ul class="skills-list" id="skillsListDesign">
-            <li>Graphic Design - 7 years experience</li>
-            <li>Branding & Identity - Creative development</li>
-            <li>Typography & Layout - Professional standards</li>
-            <li>Web Design Elements - Modern aesthetics</li>
-            <li>Social Media Graphics - Optimized content</li>
-            <li>Visual Communication - Effective design principles</li>
-          </ul>
-        </div>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Skills</p>
+        <h1>Skills</h1>
       </div>
+    </section>
+    <section class="section" style="padding-top: 0;">
+      <div class="container prose">
+        <p><strong>Photography &amp; cinematography:</strong> photography, filming, video production, lighting and composition, visual storytelling.</p>
+        <p><strong>Post-production:</strong> Adobe Premiere Pro, After Effects, Lightroom, and Photoshop; color grading and editing.</p>
+        <p><strong>Design:</strong> graphic design, typography and layout, social media graphics.</p>
+        <p><strong>Code:</strong> HTML, CSS, and Git, with more programming fundamentals in progress through WGU Computer Science.</p>
+      </div>
+    </section>
 
-      <!-- Technical Breakdown -->
-      <section class="technical-breakdown">
-        <h2 style="text-align: center; margin-bottom: 50px; background: linear-gradient(135deg, #1B16A8 0%, #7C3AED 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Technical Expertise Breakdown</h2>
-        
-        <div class="expertise-grid">
-          <div class="expertise-card">
-            <div class="expertise-icon">
-              <i class="fas fa-video"></i>
-            </div>
-            <h3>Production</h3>
-            <p>End-to-end video production from pre-production planning to final delivery, including location scouting, equipment setup, and on-set management.</p>
-          </div>
-
-          <div class="expertise-card">
-            <div class="expertise-icon">
-              <i class="fas fa-scissors"></i>
-            </div>
-            <h3>Post-Production</h3>
-            <p>Complete post-production capabilities including editing, color grading, sound design, and visual effects for professional-quality output.</p>
-          </div>
-
-          <div class="expertise-card">
-            <div class="expertise-icon">
-              <i class="fas fa-image"></i>
-            </div>
-            <h3>Photography</h3>
-            <p>Professional photography across multiple genres including portraits, events, architecture, and commercial work with advanced editing techniques.</p>
-          </div>
-
-          <div class="expertise-card">
-            <div class="expertise-icon">
-              <i class="fas fa-star"></i>
-            </div>
-            <h3>Quality & Delivery</h3>
-            <p>Commitment to exceptional quality standards with professional-grade output formats suitable for various media platforms and print applications.</p>
-          </div>
+    <section class="ig-band section" aria-labelledby="ig-band-title">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Instagram · @itwasdom</p>
+          <h2 id="ig-band-title">See the latest work on Instagram</h2>
+          <p>New photography and visual stories, posted as they happen.</p>
         </div>
-      </section>
-    </div>
-  </section>
+        <a class="btn btn-accent" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Follow @itwasdom ↗</a>
+      </div>
+    </section>
+  </main>
 
-  <!-- Call to Action -->
-  <section class="content-section" style="text-align: center; padding: 60px 0; background: linear-gradient(135deg, rgba(27, 22, 168, 0.05) 0%, rgba(15, 10, 26, 0.9) 100%);">
+  <footer class="site-footer">
     <div class="container">
-      <h2 id="skillsCtaTitle">Let's Create Something Amazing</h2>
-      <p id="skillsCtaText" style="margin-bottom: 40px; color: #bbb;">With my diverse skill set and professional experience, I'm ready to bring your vision to life</p>
-      <a href="../connect/index.html" class="connect-btn">Start Your Project</a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      &copy; 2026 Dominic Martinez. All rights reserved.
+      <p>© 2026 Dominic Martinez · Based in Myrtle Beach, SC · Available Worldwide</p>
+      <ul class="footer-links">
+        <li><a href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://github.com/ItwasDom" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
     </div>
   </footer>
-
-  <!-- Firebase (for dynamic Skills content) -->
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
-  <script src="/assets/js/firebase-config.js"></script>
-  <script src="/assets/js/firebase-init-compat.js"></script>
-  <script src="/assets/js/site-headshot.js"></script>
-  <script src="/assets/js/auth-nav.js"></script>
-  <script>
-    (function() {
-      const db = firebase.firestore();
-
-      function normalizeStringArray(value) {
-        if (!Array.isArray(value)) return [];
-        return value
-          .map(v => (v === undefined || v === null) ? '' : String(v))
-          .map(v => v.trim())
-          .filter(v => v.length > 0);
-      }
-
-      function renderList(listId, items) {
-        const ul = document.getElementById(listId);
-        if (!ul) return;
-        if (items === undefined || items === null) return; // keep hard-coded fallback
-        const normalized = normalizeStringArray(items);
-
-        ul.innerHTML = '';
-        normalized.forEach((text) => {
-          const li = document.createElement('li');
-          li.textContent = text;
-          ul.appendChild(li);
-        });
-      }
-
-      document.addEventListener('DOMContentLoaded', async function() {
-        try {
-          const snap = await db.collection('siteContent').doc('skills').get();
-          if (!snap.exists) return;
-          const data = snap.data();
-
-          const setText = (id, value) => {
-            if (value === undefined || value === null) return;
-            const el = document.getElementById(id);
-            if (el) el.textContent = String(value);
-          };
-
-          setText('skillsHeroTitle', data.heroTitle);
-          setText('skillsHeroSubtitle', data.heroSubtitle);
-          setText('skillsCtaTitle', data.ctaTitle);
-          setText('skillsCtaText', data.ctaText);
-
-          // Lists (optional). If missing/empty, static HTML remains.
-          renderList('skillsListPhotography', data.listPhotography);
-          renderList('skillsListEditing', data.listEditing);
-          renderList('skillsListSoftware', data.listSoftware);
-          renderList('skillsListDesign', data.listDesign);
-        } catch (err) {
-          console.error('Error loading skills page content:', err);
-        }
-      });
-    })();
-  </script>
-
-  <style>
-    .page-hero {
-      background: linear-gradient(135deg, rgba(27, 22, 168, 0.1) 0%, rgba(15, 10, 26, 0.9) 100%);
-      padding: 80px 20px;
-      text-align: center;
-      border-bottom: 2px solid rgba(27, 22, 168, 0.2);
-      margin-top: 80px;
-    }
-
-    .page-hero-content h1 {
-      font-size: 3rem;
-      background: linear-gradient(135deg, #fff 0%, #1B16A8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      margin-bottom: 15px;
-      font-weight: 800;
-      animation: slideInUp 0.8s ease-out;
-    }
-
-    .page-hero-content p {
-      font-size: 1.2rem;
-      color: #bbb;
-      animation: slideInUp 0.8s ease-out 0.2s both;
-    }
-
-    .skills-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 30px;
-      margin: 60px 0;
-      animation: fadeIn 1s ease-out;
-    }
-
-    .skill-section {
-      background: linear-gradient(135deg, rgba(27, 22, 168, 0.1) 0%, rgba(15, 10, 26, 0.5) 100%);
-      border: 1px solid rgba(27, 22, 168, 0.2);
-      border-radius: 16px;
-      padding: 35px;
-      transition: all 0.3s ease;
-    }
-
-    .skill-section:hover {
-      border-color: rgba(27, 22, 168, 0.5);
-      box-shadow: 0 15px 50px rgba(27, 22, 168, 0.2);
-      transform: translateY(-8px);
-    }
-
-    .skill-section h2 {
-      font-size: 1.5rem;
-      color: #1B16A8;
-      margin-bottom: 25px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-weight: 700;
-    }
-
-    .skill-section h2 i {
-      font-size: 1.8rem;
-      background: linear-gradient(135deg, #1B16A8 0%, #7C3AED 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .skills-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .skills-list li {
-      padding: 12px 0;
-      padding-left: 30px;
-      color: #ddd;
-      position: relative;
-      font-size: 0.95rem;
-      line-height: 1.6;
-    }
-
-    .skills-list li:before {
-      content: '✓';
-      position: absolute;
-      left: 0;
-      color: #1B16A8;
-      font-weight: 700;
-      font-size: 1.2rem;
-    }
-
-    .technical-breakdown {
-      margin: 80px 0;
-      animation: fadeIn 1s ease-out 0.3s both;
-    }
-
-    .expertise-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 25px;
-    }
-
-    .expertise-card {
-      background: linear-gradient(135deg, rgba(27, 22, 168, 0.15) 0%, rgba(124, 58, 237, 0.05) 100%);
-      border: 1px solid rgba(27, 22, 168, 0.2);
-      border-radius: 12px;
-      padding: 30px;
-      text-align: center;
-      transition: all 0.3s ease;
-    }
-
-    .expertise-card:hover {
-      border-color: rgba(27, 22, 168, 0.4);
-      box-shadow: 0 10px 35px rgba(27, 22, 168, 0.15);
-      transform: translateY(-5px);
-    }
-
-    .expertise-icon {
-      font-size: 2.5rem;
-      color: #1B16A8;
-      margin-bottom: 15px;
-    }
-
-    .expertise-card h3 {
-      color: #1B16A8;
-      font-size: 1.2rem;
-      margin: 15px 0;
-      font-weight: 700;
-    }
-
-    .expertise-card p {
-      color: #aaa;
-      font-size: 0.9rem;
-      line-height: 1.6;
-      margin: 0;
-    }
-
-    @media (max-width: 768px) {
-      .page-hero {
-        padding: 50px 15px;
-        margin-top: 80px;
-      }
-
-      .page-hero-content h1 {
-        font-size: 1.8rem;
-        margin-bottom: 10px;
-      }
-
-      .page-hero-content p {
-        font-size: 0.95rem;
-      }
-
-      .skills-container {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-
-      .skill-section {
-        padding: 25px;
-      }
-
-      .expertise-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
 </body>
 </html>

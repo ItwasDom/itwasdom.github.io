@@ -2,565 +2,171 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; font-src 'self' https://cdnjs.cloudflare.com data:; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://www.googleapis.com https://apis.google.com https://cdnjs.cloudflare.com; script-src-attr 'none'; connect-src 'self' https://www.gstatic.com https://*.googleapis.com https://*.firebaseio.com https://www.googleapis.com; frame-src 'self' https://*.firebaseapp.com https://*.google.com https://accounts.google.com;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Dominic Martinez - Professional Photographer & Cinematographer in San Antonio, TX. Specializing in photography, video production, and visual storytelling." />
-  <meta name="keywords" content="photographer, cinematographer, video production, San Antonio, digital cinematography, visual storytelling" />
+  <meta name="description" content="Dominic Martinez — documentary-minded photographer and cinematographer (Full Sail) and WGU Computer Science student, based in Myrtle Beach, SC and available worldwide." />
   <meta name="author" content="Dominic Martinez" />
-  <meta property="og:title" content="Dominic Martinez | Photographer & Cinematographer" />
-  <meta property="og:description" content="Professional Photographer & Cinematographer in San Antonio, TX specializing in photography, video production, and visual storytelling." />
+  <meta property="og:title" content="Dominic Martinez | Photographer & Cinematographer · Myrtle Beach, SC" />
+  <meta property="og:description" content="Dominic Martinez — documentary-minded photographer and cinematographer (Full Sail) and WGU Computer Science student, based in Myrtle Beach, SC and available worldwide." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="image/Headshot.jpg" />
+  <meta property="og:image" content="https://itwasdom.com/image/headshot-web.svg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Dominic Martinez | Photographer & Cinematographer" />
-  <meta name="twitter:description" content="Professional Photographer & Cinematographer in San Antonio, TX" />
-  <title>Dominic Martinez | Photographer & Cinematographer</title>
-  <link rel="icon" type="image/x-icon" href="image/Headshot.jpg" />
-  <link rel="stylesheet" href="styles.css" />
-  <!-- Font Awesome for icons -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
-  />
+  <title>Dominic Martinez | Photographer & Cinematographer · Myrtle Beach, SC</title>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <!-- Top Navigation Hub -->
-  <header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
     <div class="container">
-      <div class="logo">Dominic Martinez</div>
-      <nav>
+      <a class="brand" href="/">itwasdom</a>
+      <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="about/index.html">About</a></li>
-          <li><a href="experience/index.html">Experience</a></li>
-          <li><a href="skills/index.html">Skills</a></li>
-          <li><a href="portfolio/index.html">Portfolio</a></li>
-          <li><a href="connect/index.html">Connect</a></li>
-          <li class="auth-nav-item">
-            <a id="authNavBtn" href="user/login.html" class="login-nav-btn">Login / Sign Up</a>
-            <div id="authDropdown" class="auth-dropdown">
-              <a id="authDashboardLink" href="user/dashboard.html">My Dashboard</a>
-              <a href="#" id="authLogoutBtn">Logout</a>
-            </div>
-          </li>
+          <li><a href="/#work">Work</a></li>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a class="nav-ig" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">@itwasdom ↗</a></li>
         </ul>
       </nav>
     </div>
   </header>
+  <main id="main">
 
-   <!-- Hero Section with Background Image and Profile Picture -->
-  <section id="hero">
-    <div class="hero-overlay">
-      <!-- Profile Picture Placeholder -->
-      <img src="image/Headshot.jpg" alt="Profile Picture" class="profile-pic" data-site-headshot />
-      <h1 id="homeHeroTitle">Capturing Moments, Creating Stories</h1>
-      <p id="homeHeroSubtitle">Photography & Cinematography by Dominic Martinez</p>
-      <a class="btn" href="portfolio/index.html"><span id="homeHeroButtonText">View Portfolio</span></a>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="content-section">
-    <div class="container">
-      <h2 id="homeAboutTitle">About Me</h2>
-      <p id="homeAboutP1">
-        I’m Dominic Martinez, a passionate photographer and cinematographer based in San Antonio, TX.
-        With a background in Digital Cinematography from Full Sail University and extensive experience in
-        photography and video production, I bring stories to life through my lens.
-      </p>
-      <p id="homeAboutP2">
-        My work captures emotions and moments, blending artistic vision with technical precision to create
-        unforgettable visuals.
-      </p>
-    </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience" class="content-section">
-    <div class="container">
-      <h2 id="homeExperienceTitle">Experience</h2>
-      <div class="experience">
-        <h3 id="homeExperienceWorkSubheading">Work Experience</h3>
-        <ul id="homeExperienceWorkList">
-          <li>
-            <strong>Sales Associate</strong> – The Camera Exchange, San Antonio, TX <span>(Feb 2022 - 2023)</span>
-          </li>
-          <li>
-            <strong>Sales Lead</strong> – MarketSource/Target Mobile, San Antonio, TX <span>(May 2021 - 2022)</span>
-          </li>
-          <li>
-            <strong>Various Roles</strong> – Security, Event Security, Customer Service, and Culinary <span>(Various positions in San Antonio, TX)</span>
-          </li>
-        </ul>
-        <h3 id="homeExperienceEducationSubheading">Education</h3>
-        <ul id="homeExperienceEducationList">
-          <li>
-            <strong>Bachelor's in Digital Cinematography</strong> – Full Sail University <span>(Jul 2020 - 2023)</span>
-          </li>
-        </ul>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Based in Myrtle Beach, SC · Available Worldwide</p>
+          <h1>Dominic Martinez</h1>
+          <p class="subhead">Documentary-minded photographer and cinematographer (Full Sail) telling visual stories wherever the work leads—plus building in code as a WGU CS student.</p>
+          <div class="actions">
+            <a class="btn btn-accent" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Follow @itwasdom ↗</a>
+            <a class="btn btn-ghost" href="#work">Selected Work ↓</a>
+          </div>
+        </div>
+        <div class="hero-frame">
+          <img src="/image/headshot-web.svg" alt="Portrait of Dominic Martinez" width="600" height="900" />
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="content-section">
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <p class="eyebrow">Selected Work</p>
+        <h2 id="work-title">Portraits, places, and <em>real moments</em></h2>
+
+        <div class="beat" id="portraits">
+          <div class="beat-head">
+            <h3>Portraits</h3>
+            <a class="tag" href="/services/portraits/">Portrait sessions →</a>
+          </div>
+          <div class="grid grid-3">
+        <a class="tile ratio-4x5" href="/image/portfolio/smiling-boy.svg" data-lightbox data-full="/image/portfolio/smiling-boy.svg" data-caption="Portrait · Smiling Boy">
+          <img src="/image/portfolio/smiling-boy.svg" alt="Portrait of a smiling child in a winter coat" loading="lazy" />
+          <span class="tile-tag tag">Portrait</span>
+        </a>
+        <a class="tile ratio-4x5" href="/image/portfolio/gorgeous-cat.svg" data-lightbox data-full="/image/portfolio/gorgeous-cat.svg" data-caption="Portrait · Gorgeous Cat">
+          <img src="/image/portfolio/gorgeous-cat.svg" alt="Black and white portrait of a cat reflected on a glass table" loading="lazy" />
+          <span class="tile-tag tag">Portrait</span>
+        </a>
+        <div class="tile placeholder ratio-4x5" role="img" aria-label="Portrait · 03 — Awaiting Export"><span>Portrait · 03 — Awaiting Export</span></div>
+          </div>
+        </div>
+
+        <div class="beat" id="real-estate">
+          <div class="beat-head">
+            <h3>Real Estate</h3>
+            <a class="tag" href="/services/real-estate/">Real estate photography →</a>
+          </div>
+          <div class="grid grid-2">
+        <div class="tile placeholder ratio-16x9" role="img" aria-label="Real Estate · 01 — Awaiting Export"><span>Real Estate · 01 — Awaiting Export</span></div>
+        <div class="tile placeholder ratio-16x9" role="img" aria-label="Real Estate · 02 — Awaiting Export"><span>Real Estate · 02 — Awaiting Export</span></div>
+          </div>
+        </div>
+
+        <div class="beat" id="documentary">
+          <div class="beat-head">
+            <h3>Documentary</h3>
+            <a class="tag" href="/services/documentary/">Documentary work →</a>
+          </div>
+          <div class="grid grid-doc">
+        <a class="tile ratio-4x5" href="/image/portfolio/the-alamo.svg" data-lightbox data-full="/image/portfolio/the-alamo.svg" data-caption="Documentary · The Alamo">
+          <img src="/image/portfolio/the-alamo.svg" alt="The Alamo mission facade framed by trees under a blue sky" loading="lazy" />
+          <span class="tile-tag tag">Documentary</span>
+        </a>
+        <a class="tile ratio-4x5" href="/image/portfolio/la-antorcha.svg" data-lightbox data-full="/image/portfolio/la-antorcha.svg" data-caption="Documentary · La Antorcha">
+          <img src="/image/portfolio/la-antorcha.svg" alt="The red La Antorcha sculpture against a pale sky" loading="lazy" />
+          <span class="tile-tag tag">Documentary</span>
+        </a>
+        <div class="tile placeholder ratio-16x9" role="img" aria-label="Documentary · 03 — Awaiting Export"><span>Documentary · 03 — Awaiting Export</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ig-band section" aria-labelledby="ig-band-title">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Instagram · @itwasdom</p>
+          <h2 id="ig-band-title">See the latest work on Instagram</h2>
+          <p>New photography and visual stories, posted as they happen.</p>
+        </div>
+        <a class="btn btn-accent" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Follow @itwasdom ↗</a>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Visual stories, <em>wherever the work leads</em></h2>
+          <p style="margin-top: 24px;">I'm <strong>Dominic Martinez</strong>, a photographer and cinematographer trained in Digital Cinematography at Full Sail University. I make documentary-minded images: portraits, places, and the unscripted moments in between.</p>
+          <p>My home base is <strong>Myrtle Beach, SC</strong>, and I'm available for projects worldwide. For the latest work, follow along on <a href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Instagram @itwasdom</a>.</p>
+        </div>
+        <aside class="cs-card" aria-labelledby="cs-title">
+          <p class="eyebrow" style="margin: 0;">WGU · B.S. Computer Science</p>
+          <h3 id="cs-title">Building in code</h3>
+          <p>Alongside photography, I'm studying Computer Science at Western Governors University. A few things I've built:</p>
+          <ul class="project-list">
+            <li>
+              <a class="project-row" href="https://github.com/ItwasDom/T.I.M---Time-is-Money" target="_blank" rel="noopener noreferrer">
+                <span class="meta">Swift · iOS</span>
+                <span class="row-title"><span>SecondWorth</span><span aria-hidden="true">↗</span></span>
+                <span class="row-desc">An iOS app built in Swift as part of my CS work.</span>
+              </a>
+            </li>
+            <li>
+              <a class="project-row" href="https://github.com/ItwasDom/itwasdom.github.io" target="_blank" rel="noopener noreferrer">
+                <span class="meta">HTML · CSS · GitHub Pages</span>
+                <span class="row-title"><span>itwasdom.com</span><span aria-hidden="true">↗</span></span>
+                <span class="row-desc">This site: a hand-built static portfolio with no frameworks or backend.</span>
+              </a>
+            </li>
+            <li>
+              <div class="project-row">
+                <span class="meta">In progress</span>
+                <span class="row-title"><span>More projects coming soon</span></span>
+                <span class="row-desc">New coursework and personal projects will be added here.</span>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-      <h2 id="homeSkillsTitle">Skills</h2>
-      <ul class="skills-list" id="homeSkillsList">
-        <li>Photography (8 years)</li>
-        <li>Filming (7 years)</li>
-        <li>Video Production (6 years)</li>
-        <li>Video Editing (6 years)</li>
-        <li>Adobe Premiere Pro (6 years)</li>
-        <li>Adobe After Effects (2 years)</li>
-        <li>Adobe Lightroom (6 years)</li>
-        <li>Adobe Photoshop (6 years)</li>
-        <li>Graphic Design (7 years)</li>
+      <p>© 2026 Dominic Martinez · Based in Myrtle Beach, SC · Available Worldwide</p>
+      <ul class="footer-links">
+        <li><a href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://github.com/ItwasDom" target="_blank" rel="noopener noreferrer">GitHub</a></li>
       </ul>
     </div>
-  </section>
-
-  <!-- Portfolio Section -->
-  <section id="portfolio" class="content-section">
-    <div class="container">
-      <h2 id="homePortfolioTitle">Portfolio</h2>
-      <p id="homePortfolioIntro" style="margin-bottom: 40px;">Explore my latest work in photography and cinematography.</p>
-      <div id="homePortfolioPreviewStatus" class="home-portfolio-preview-status">Loading projects…</div>
-      <div id="homePortfolioPreviewGrid" class="home-portfolio-preview-grid" aria-label="Latest portfolio projects"></div>
-      <div style="text-align: center; margin-top: 60px;">
-        <a href="portfolio/index.html" class="portfolio-view-btn">
-          <i class="fas fa-images"></i> <span id="homePortfolioViewButtonText">View Full Portfolio</span>
-          <i class="fas fa-arrow-right"></i>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Quick Links Section -->
-  <section class="content-section" style="background: linear-gradient(135deg, rgba(27, 22, 168, 0.05) 0%, rgba(15, 10, 26, 0.9) 100%);">
-    <div class="container">
-      <h2 id="homeLearnMoreTitle" style="text-align: center; margin-bottom: 50px; background: linear-gradient(135deg, #1B16A8 0%, #7C3AED 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Learn More</h2>
-      <div class="quick-links-grid">
-        <a href="about/index.html" class="quick-link-card">
-          <div class="link-icon">
-            <i class="fas fa-user"></i>
-          </div>
-          <h3 id="homeQuickAboutTitle">About Me</h3>
-          <p id="homeQuickAboutText">Learn about my background, passion for photography, and creative approach to visual storytelling.</p>
-        </a>
-
-        <a href="experience/index.html" class="quick-link-card">
-          <div class="link-icon">
-            <i class="fas fa-briefcase"></i>
-          </div>
-          <h3 id="homeQuickExperienceTitle">Experience</h3>
-          <p id="homeQuickExperienceText">Explore my professional background, work history, and education in digital cinematography.</p>
-        </a>
-
-        <a href="skills/index.html" class="quick-link-card">
-          <div class="link-icon">
-            <i class="fas fa-wand-magic-sparkles"></i>
-          </div>
-          <h3 id="homeQuickSkillsTitle">Skills</h3>
-          <p id="homeQuickSkillsText">Discover my technical expertise in photography, videography, editing, and creative software.</p>
-        </a>
-
-        <a href="connect/index.html" class="quick-link-card">
-          <div class="link-icon">
-            <i class="fas fa-envelope"></i>
-          </div>
-          <h3 id="homeQuickConnectTitle">Connect</h3>
-          <p id="homeQuickConnectText">Get in touch for collaborations, bookings, or to discuss your next creative project.</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Call to Action -->
-  <section class="content-section" style="text-align: center; padding: 80px 0;">
-    <div class="container">
-      <h2 id="homeCtaTitle">Ready to Create Something Amazing?</h2>
-      <p id="homeCtaText" style="margin-bottom: 40px; color: #bbb; font-size: 1.1rem;">Let's bring your vision to life with professional photography and cinematography.</p>
-      <a href="connect/index.html" class="connect-btn"><span id="homeCtaButtonText">Get in Touch</span></a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      &copy; 2026 Dominic Martinez. All rights reserved.
-    </div>
   </footer>
-
-  <!-- Firebase (for dynamic home content) -->
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
-  <script src="/assets/js/firebase-config.js"></script>
-  <script src="/assets/js/firebase-init-compat.js"></script>
-  <script src="/assets/js/site-headshot.js"></script>
-  <script src="/assets/js/auth-nav.js"></script>
-  <script>
-    (function() {
-      const db = firebase.firestore();
-
-      document.addEventListener('DOMContentLoaded', async function() {
-        try {
-          const snap = await db.collection('siteContent').doc('home').get();
-          if (!snap.exists) {
-            // Keep hard-coded fallback content if no CMS doc exists.
-            // Do not return: other homepage features (like portfolio preview)
-            // should still load.
-          } else {
-            const data = snap.data();
-
-          const setText = (id, value) => {
-            if (value === undefined || value === null) return;
-            const el = document.getElementById(id);
-            if (el) el.textContent = String(value);
-          };
-
-          const normalizeStringArray = (value) => {
-            if (!Array.isArray(value)) return [];
-            return value
-              .map(v => (v === undefined || v === null) ? '' : String(v))
-              .map(v => v.trim())
-              .filter(v => v.length > 0);
-          };
-
-          const renderSimpleList = (ulId, items) => {
-            const ul = document.getElementById(ulId);
-            if (!ul) return;
-            if (items === undefined || items === null) return; // keep hard-coded fallback
-            const normalized = normalizeStringArray(items);
-            ul.innerHTML = '';
-            normalized.forEach((text) => {
-              const li = document.createElement('li');
-              li.textContent = text;
-              ul.appendChild(li);
-            });
-          };
-
-          const normalizeHomeTimelineItems = (value) => {
-            if (!Array.isArray(value)) return [];
-            return value
-              .filter(Boolean)
-              .map((item) => ({
-                title: item.title ? String(item.title).trim() : '',
-                company: item.company ? String(item.company).trim() : '',
-                dates: item.dates ? String(item.dates).trim() : '',
-              }))
-              .filter((item) => Object.values(item).some(v => v && v.length > 0));
-          };
-
-          const renderTimelineList = (ulId, itemsRaw) => {
-            const ul = document.getElementById(ulId);
-            if (!ul) return;
-            if (itemsRaw === undefined || itemsRaw === null) return; // keep hard-coded fallback
-
-            const items = normalizeHomeTimelineItems(itemsRaw);
-            ul.innerHTML = '';
-            items.forEach((it) => {
-              const li = document.createElement('li');
-
-              const strong = document.createElement('strong');
-              strong.textContent = it.title;
-              li.appendChild(strong);
-
-              if (it.company) {
-                li.appendChild(document.createTextNode(' – ' + it.company + ' '));
-              }
-
-              if (it.dates) {
-                const span = document.createElement('span');
-                span.textContent = '(' + it.dates + ')';
-                li.appendChild(span);
-              }
-
-              ul.appendChild(li);
-            });
-          };
-
-          const setTag = (id, value) => {
-            const el = document.getElementById(id);
-            if (!el) return;
-            if (value === undefined || value === null) return;
-            const v = String(value);
-            el.textContent = v;
-            el.style.display = v.trim().length ? '' : 'none';
-          };
-
-          setText('homeHeroTitle', data.heroTitle);
-          setText('homeHeroSubtitle', data.heroSubtitle);
-          setText('homeHeroButtonText', data.heroButtonText);
-
-          setText('homeAboutTitle', data.aboutTitle);
-          setText('homeAboutP1', data.aboutP1);
-          setText('homeAboutP2', data.aboutP2);
-
-          setText('homeExperienceTitle', data.experienceTitle);
-          setText('homeExperienceWorkSubheading', data.experienceWorkSubheading);
-          setText('homeExperienceEducationSubheading', data.experienceEducationSubheading);
-          renderTimelineList('homeExperienceWorkList', data.homeWorkItems);
-          renderTimelineList('homeExperienceEducationList', data.homeEducationItems);
-
-          setText('homeSkillsTitle', data.skillsTitle);
-          renderSimpleList('homeSkillsList', data.homeSkillsItems);
-
-          setText('homePortfolioTitle', data.portfolioTitle);
-          setText('homePortfolioIntro', data.portfolioIntro);
-          setText('homePortfolioViewButtonText', data.portfolioViewButtonText);
-
-          setText('homeLearnMoreTitle', data.learnMoreTitle);
-
-          setText('homeQuickAboutTitle', data.quickAboutTitle);
-          setText('homeQuickAboutText', data.quickAboutText);
-          setText('homeQuickExperienceTitle', data.quickExperienceTitle);
-          setText('homeQuickExperienceText', data.quickExperienceText);
-          setText('homeQuickSkillsTitle', data.quickSkillsTitle);
-          setText('homeQuickSkillsText', data.quickSkillsText);
-          setText('homeQuickConnectTitle', data.quickConnectTitle);
-          setText('homeQuickConnectText', data.quickConnectText);
-
-            setText('homeCtaTitle', data.ctaTitle);
-            setText('homeCtaText', data.ctaText);
-            setText('homeCtaButtonText', data.ctaButtonText);
-          }
-        } catch (err) {
-          console.error('Error loading home page content:', err);
-        }
-
-        // Home portfolio preview (latest up to 6)
-        try {
-          const statusEl = document.getElementById('homePortfolioPreviewStatus');
-          const gridEl = document.getElementById('homePortfolioPreviewGrid');
-          if (!statusEl || !gridEl) return;
-
-          const normalizeHttpUrl = (url) => {
-            if (typeof url !== 'string') return null;
-            try {
-              const u = new URL(url, window.location.href);
-              if (u.protocol !== 'http:' && u.protocol !== 'https:') return null;
-              return u.href;
-            } catch {
-              return null;
-            }
-          };
-
-          const pickPreviewThumb = (it) => {
-            if (!it) return null;
-            const thumbUrlsRaw = Array.isArray(it.thumbUrls) ? it.thumbUrls : (it.thumbUrl ? [it.thumbUrl] : []);
-            const imageUrlsRaw = Array.isArray(it.imageUrls) ? it.imageUrls : (it.imageUrl ? [it.imageUrl] : []);
-            const thumbs = thumbUrlsRaw.map(normalizeHttpUrl).filter(Boolean);
-            const images = imageUrlsRaw.map(normalizeHttpUrl).filter(Boolean);
-            return (thumbs[0] || images[0] || null);
-          };
-
-          statusEl.textContent = 'Loading projects…';
-          gridEl.innerHTML = '';
-
-          db.collection('portfolio')
-            .orderBy('createdAt', 'desc')
-            .limit(6)
-            .onSnapshot((snap) => {
-              const items = [];
-              snap.forEach((doc) => items.push({ id: doc.id, ...(doc.data() || {}) }));
-
-              gridEl.innerHTML = '';
-              if (!items.length) {
-                statusEl.textContent = 'No projects yet. Check back soon.';
-                return;
-              }
-
-              statusEl.textContent = '';
-              items.forEach((it) => {
-                const title = (it && typeof it.title === 'string' && it.title.trim()) ? it.title.trim() : 'Untitled project';
-                const thumb = pickPreviewThumb(it);
-                const captionRaw = (it && typeof it.caption === 'string') ? it.caption.trim() : '';
-                const a = document.createElement('a');
-                if (it && it.id) a.href = `portfolio/index.html?open=${encodeURIComponent(String(it.id))}`;
-                else a.href = 'portfolio/index.html';
-                a.className = 'home-portfolio-preview-btn';
-                a.setAttribute('aria-label', `View portfolio: ${title}`);
-
-                if (thumb) {
-                  const img = document.createElement('img');
-                  img.className = 'home-portfolio-preview-thumb';
-                  img.loading = 'lazy';
-                  img.decoding = 'async';
-                  img.alt = '';
-                  img.src = thumb;
-                  a.appendChild(img);
-                }
-
-                const textWrap = document.createElement('div');
-                textWrap.className = 'home-portfolio-preview-text';
-
-                const span = document.createElement('div');
-                span.className = 'home-portfolio-preview-title';
-                span.textContent = title;
-                textWrap.appendChild(span);
-
-                if (captionRaw) {
-                  const cap = document.createElement('div');
-                  cap.className = 'home-portfolio-preview-caption';
-                  cap.textContent = `"${captionRaw}"`;
-                  textWrap.appendChild(cap);
-                }
-
-                a.appendChild(textWrap);
-
-                const arrow = document.createElement('span');
-                arrow.className = 'home-portfolio-preview-arrow';
-                arrow.innerHTML = '<i class="fas fa-arrow-right"></i>';
-                a.appendChild(arrow);
-
-                gridEl.appendChild(a);
-              });
-            }, (err) => {
-              console.error('Error loading portfolio preview:', err);
-              statusEl.textContent = 'Could not load projects right now.';
-              gridEl.innerHTML = '';
-            });
-        } catch (err) {
-          console.error('Error wiring portfolio preview:', err);
-        }
-      });
-    })();
-  </script>
-
-  <!-- Structured Data (JSON-LD) -->
-  <script type="application/ld+json" id="structuredDataJson"></script>
-  <script>
-    (function () {
-      const el = document.getElementById('structuredDataJson');
-      if (!el) return;
-
-      const data = {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Dominic Martinez",
-        "jobTitle": "Photographer & Cinematographer",
-        "url": window.location.origin,
-        "sameAs": [
-          "https://instagram.com/itwasdom/",
-          "https://www.youtube.com/@itwasdom"
-        ],
-        "location": {
-          "@type": "City",
-          "name": "San Antonio, TX"
-        },
-        "knowsAbout": [
-          "Photography",
-          "Cinematography",
-          "Video Production",
-          "Video Editing",
-          "Adobe Premiere Pro",
-          "Adobe After Effects",
-          "Adobe Lightroom",
-          "Adobe Photoshop",
-          "Graphic Design"
-        ]
-      };
-
-      el.textContent = JSON.stringify(data);
-    })();
-  </script>
-
-  <style>
-    .quick-links-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 30px;
-      margin: 60px 0;
-    }
-
-    .quick-link-card {
-      background: linear-gradient(135deg, rgba(27, 22, 168, 0.15) 0%, rgba(124, 58, 237, 0.05) 100%);
-      border: 1px solid rgba(27, 22, 168, 0.2);
-      border-radius: 16px;
-      padding: 40px;
-      text-decoration: none;
-      color: inherit;
-      transition: all 0.3s ease;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      animation: fadeInScale 0.8s ease-out;
-    }
-
-    .quick-link-card:hover {
-      border-color: rgba(27, 22, 168, 0.5);
-      box-shadow: 0 15px 50px rgba(27, 22, 168, 0.2);
-      transform: translateY(-10px);
-    }
-
-    .link-icon {
-      font-size: 3rem;
-      color: #1B16A8;
-      margin-bottom: 20px;
-      transition: all 0.3s ease;
-    }
-
-    .quick-link-card:hover .link-icon {
-      transform: scale(1.15) rotate(5deg);
-      color: #7C3AED;
-    }
-
-    .quick-link-card h3 {
-      font-size: 1.3rem;
-      color: #1B16A8;
-      margin: 15px 0;
-      font-weight: 700;
-    }
-
-    .quick-link-card p {
-      color: #aaa;
-      font-size: 0.95rem;
-      line-height: 1.6;
-      margin: 0;
-      flex-grow: 1;
-    }
-
-    @media (max-width: 768px) {
-      #hero {
-        margin-top: 70px;
-        min-height: 650px;
-        padding: 40px 15px;
-      }
-
-      #hero .hero-overlay {
-        padding: 60px 20px;
-      }
-
-      #hero h1 {
-        font-size: 1.8rem;
-        margin-bottom: 15px;
-      }
-
-      #hero p {
-        font-size: 0.95rem;
-        margin-bottom: 30px;
-      }
-
-      #hero .profile-pic {
-        margin: 0 auto 30px;
-      }
-
-      .quick-links-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        margin-top: 40px;
-      }
-
-      .quick-link-card {
-        padding: 30px;
-      }
-
-      .content-section {
-        padding: 60px 20px;
-      }
-    }
-  </style>
+  <script src="/assets/js/lightbox.js" defer></script>
 </body>
 </html>

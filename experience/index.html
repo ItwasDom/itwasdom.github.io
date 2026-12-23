@@ -1,409 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; font-src 'self' https://cdnjs.cloudflare.com data:; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://www.googleapis.com https://apis.google.com https://cdnjs.cloudflare.com; script-src-attr 'none'; connect-src 'self' https://www.gstatic.com https://*.googleapis.com https://*.firebaseio.com https://www.googleapis.com; frame-src 'self' https://*.firebaseapp.com https://*.google.com https://accounts.google.com;">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Experience - Dominic Martinez's professional background in photography and cinematography">
-  <meta name="keywords" content="experience, work history, education, Dominic Martinez, photographer">
-  <title>Experience - Dominic Martinez | Photographer & Cinematographer</title>
-  <link rel="icon" type="image/x-icon" href="../image/Headshot.jpg">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-  <link rel="stylesheet" href="../styles.css">
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Experience — Dominic Martinez, based in Myrtle Beach, SC." />
+  <meta name="author" content="Dominic Martinez" />
+  <meta property="og:title" content="Experience | Dominic Martinez" />
+  <meta property="og:description" content="Experience — Dominic Martinez, based in Myrtle Beach, SC." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://itwasdom.com/image/Headshot.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Experience | Dominic Martinez</title>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <!-- Header Navigation -->
-  <header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
     <div class="container">
-      <div class="logo"><a href="../index.html" style="text-decoration: none; color: inherit;">Dominic Martinez</a></div>
-      <nav>
+      <a class="brand" href="/">itwasdom</a>
+      <nav aria-label="Primary">
         <ul class="nav-links">
-          <li><a href="../about/index.html">About</a></li>
-          <li><a href="./index.html">Experience</a></li>
-          <li><a href="../skills/index.html">Skills</a></li>
-          <li><a href="../portfolio/index.html">Portfolio</a></li>
-          <li><a href="../connect/index.html">Connect</a></li>
-          <li class="auth-nav-item">
-            <a id="authNavBtn" href="../user/login.html" class="login-nav-btn">Login / Sign Up</a>
-            <div id="authDropdown" class="auth-dropdown">
-              <a id="authDashboardLink" href="../user/dashboard.html">My Dashboard</a>
-              <a href="#" id="authLogoutBtn">Logout</a>
-            </div>
-          </li>
+          <li><a href="/#work">Work</a></li>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a class="nav-ig" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">@itwasdom ↗</a></li>
         </ul>
       </nav>
     </div>
   </header>
+  <main id="main">
 
-  <!-- Page Title Section -->
-  <section class="page-hero">
-    <div class="page-hero-content">
-      <h1 id="experienceHeroTitle">Experience</h1>
-      <p id="experienceHeroSubtitle">Professional Background &amp; Education</p>
-    </div>
-  </section>
-
-  <!-- Experience Content Section -->
-  <section class="content-section">
-    <div class="container">
-      <div class="experience-grid">
-        <!-- Work Experience -->
-        <div class="experience-panel">
-          <div class="panel-header">
-            <i class="fas fa-briefcase"></i>
-            <h2 id="experienceWorkHeading">Work Experience</h2>
-          </div>
-          <div class="experience">
-            <ul id="experienceWorkList">
-              <li>
-                <h3>Sales Associate</h3>
-                <p class="company">The Camera Exchange, San Antonio, TX</p>
-                <p class="duration"><i class="fas fa-calendar"></i> Feb 2022 - 2023</p>
-                <p class="description">Provided expert product knowledge and customer service in professional camera equipment sales, assisting photographers and videographers with gear selection and technical support.</p>
-              </li>
-              <li>
-                <h3>Sales Lead</h3>
-                <p class="company">MarketSource/Target Mobile, San Antonio, TX</p>
-                <p class="duration"><i class="fas fa-calendar"></i> May 2021 - 2022</p>
-                <p class="description">Led sales team initiatives and provided exceptional customer service while managing mobile device sales and client relationships.</p>
-              </li>
-              <li>
-                <h3>Various Roles</h3>
-                <p class="company">San Antonio, TX</p>
-                <p class="duration"><i class="fas fa-calendar"></i> Various Periods</p>
-                <p class="description">Developed diverse skill sets through positions in security, event coordination, customer service, and culinary industries.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Education -->
-        <div class="experience-panel">
-          <div class="panel-header">
-            <i class="fas fa-graduation-cap"></i>
-            <h2 id="experienceEducationHeading">Education</h2>
-          </div>
-          <div class="experience">
-            <ul id="experienceEducationList">
-              <li>
-                <h3>Bachelor's in Digital Cinematography</h3>
-                <p class="company">Full Sail University</p>
-                <p class="duration"><i class="fas fa-calendar"></i> Jul 2020 - 2023</p>
-                <p class="description">Comprehensive program covering cinematography, film production, editing, visual effects, and post-production techniques. Developed expertise in industry-standard software and production workflows.</p>
-              </li>
-            </ul>
-          </div>
-        </div>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Experience</p>
+        <h1>Experience</h1>
       </div>
-    </div>
-  </section>
-
-  <!-- Skills Preview -->
-  <section class="content-section" style="background: linear-gradient(135deg, rgba(27, 22, 168, 0.05) 0%, rgba(15, 10, 26, 0.9) 100%);">
-    <div class="container">
-      <h2 style="text-align: center; margin-bottom: 40px; background: linear-gradient(135deg, #1B16A8 0%, #7C3AED 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Skills Overview</h2>
-      <p style="text-align: center; color: #bbb; margin-bottom: 30px;">Comprehensive expertise across photography, videography, and post-production</p>
-      <div class="skills-preview">
-        <div class="skill-category">
-          <h3>Photography & Videography</h3>
-          <p>8+ years in photography, 7+ years filming expertise with technical proficiency in lighting, composition, and visual storytelling.</p>
-        </div>
-        <div class="skill-category">
-          <h3>Production & Editing</h3>
-          <p>6+ years of video production and editing experience with advanced proficiency in Adobe Premiere Pro and post-production workflows.</p>
-        </div>
-        <div class="skill-category">
-          <h3>Creative Software</h3>
-          <p>Expert-level knowledge of Adobe Creative Suite including Lightroom, Photoshop, After Effects for comprehensive post-production needs.</p>
-        </div>
-        <div class="skill-category">
-          <h3>Graphic Design</h3>
-          <p>7+ years of graphic design experience, creating visual assets and branded content for various projects and clients.</p>
-        </div>
+    </section>
+    <section class="section" style="padding-top: 0;">
+      <div class="container prose">
+        <p><strong>Digital Cinematography</strong> — Full Sail University (2020–2023)</p>
+        <p><strong>B.S. Computer Science</strong> — Western Governors University (in progress)</p>
+        <p><strong>Delivery Driver</strong> — Amazon (current)</p>
+        <p><strong>Sales Associate</strong> — The Camera Exchange (2022–2023)</p>
+        <p><strong>Sales Lead</strong> — MarketSource / Target Mobile (2021–2022)</p>
       </div>
-      <div style="text-align: center; margin-top: 50px;">
-        <a href="../skills/index.html" class="portfolio-view-btn">
-          <i class="fas fa-arrow-right"></i> View Complete Skills
-        </a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
-  <footer>
+    <section class="ig-band section" aria-labelledby="ig-band-title">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Instagram · @itwasdom</p>
+          <h2 id="ig-band-title">See the latest work on Instagram</h2>
+          <p>New photography and visual stories, posted as they happen.</p>
+        </div>
+        <a class="btn btn-accent" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Follow @itwasdom ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-      &copy; 2026 Dominic Martinez. All rights reserved.
+      <p>© 2026 Dominic Martinez · Based in Myrtle Beach, SC · Available Worldwide</p>
+      <ul class="footer-links">
+        <li><a href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://github.com/ItwasDom" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
     </div>
   </footer>
-
-  <!-- Firebase (for dynamic Experience content) -->
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
-  <script src="/assets/js/firebase-config.js"></script>
-  <script src="/assets/js/firebase-init-compat.js"></script>
-  <script src="/assets/js/site-headshot.js"></script>
-  <script src="/assets/js/auth-nav.js"></script>
-  <script>
-    (function() {
-      const db = firebase.firestore();
-
-      function normalizeExperienceItems(value) {
-        if (!Array.isArray(value)) return [];
-        return value
-          .filter(Boolean)
-          .map((item) => ({
-            title: item.title ? String(item.title).trim() : '',
-            company: item.company ? String(item.company).trim() : '',
-            dates: item.dates ? String(item.dates).trim() : '',
-            description: item.description ? String(item.description).trim() : '',
-          }))
-          .filter((item) => Object.values(item).some(v => v && v.length > 0));
-      }
-
-      function renderExperienceList(listId, itemsRaw) {
-        const ul = document.getElementById(listId);
-        if (!ul) return;
-        if (itemsRaw === undefined || itemsRaw === null) return; // keep hard-coded fallback
-        const items = normalizeExperienceItems(itemsRaw);
-
-        ul.innerHTML = '';
-        items.forEach((it) => {
-          const li = document.createElement('li');
-
-          const h3 = document.createElement('h3');
-          h3.textContent = it.title;
-          li.appendChild(h3);
-
-          if (it.company) {
-            const company = document.createElement('p');
-            company.className = 'company';
-            company.textContent = it.company;
-            li.appendChild(company);
-          }
-
-          if (it.dates) {
-            const duration = document.createElement('p');
-            duration.className = 'duration';
-            duration.innerHTML = '<i class="fas fa-calendar"></i> ';
-            duration.appendChild(document.createTextNode(it.dates));
-            li.appendChild(duration);
-          }
-
-          if (it.description) {
-            const desc = document.createElement('p');
-            desc.className = 'description';
-            desc.textContent = it.description;
-            li.appendChild(desc);
-          }
-
-          ul.appendChild(li);
-        });
-      }
-
-      document.addEventListener('DOMContentLoaded', async function() {
-        try {
-          const snap = await db.collection('siteContent').doc('experience').get();
-          if (!snap.exists) return;
-          const data = snap.data();
-
-          const setText = (id, value) => {
-            if (value === undefined || value === null) return;
-            const el = document.getElementById(id);
-            if (el) el.textContent = String(value);
-          };
-
-          setText('experienceHeroTitle', data.heroTitle);
-          setText('experienceHeroSubtitle', data.heroSubtitle);
-          setText('experienceWorkHeading', data.workHeading);
-          setText('experienceEducationHeading', data.educationHeading);
-
-          // Lists (optional). If missing/empty, static HTML remains.
-          renderExperienceList('experienceWorkList', data.workItems);
-          renderExperienceList('experienceEducationList', data.educationItems);
-        } catch (err) {
-          console.error('Error loading experience page content:', err);
-        }
-      });
-    })();
-  </script>
-
-  <style>
-    .page-hero {
-      background: linear-gradient(135deg, rgba(27, 22, 168, 0.1) 0%, rgba(15, 10, 26, 0.9) 100%);
-      padding: 80px 20px;
-      text-align: center;
-      border-bottom: 2px solid rgba(27, 22, 168, 0.2);
-      margin-top: 80px;
-    }
-
-    .page-hero-content h1 {
-      font-size: 3rem;
-      background: linear-gradient(135deg, #fff 0%, #1B16A8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      margin-bottom: 15px;
-      font-weight: 800;
-      animation: slideInUp 0.8s ease-out;
-    }
-
-    .page-hero-content p {
-      font-size: 1.2rem;
-      color: #bbb;
-      animation: slideInUp 0.8s ease-out 0.2s both;
-    }
-
-    .experience-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      margin: 60px 0;
-      animation: fadeIn 1s ease-out;
-    }
-
-    .experience-panel {
-      background: linear-gradient(135deg, rgba(27, 22, 168, 0.1) 0%, rgba(15, 10, 26, 0.5) 100%);
-      border: 1px solid rgba(27, 22, 168, 0.2);
-      border-radius: 16px;
-      padding: 40px;
-      transition: all 0.3s ease;
-    }
-
-    .experience-panel:hover {
-      border-color: rgba(27, 22, 168, 0.5);
-      box-shadow: 0 10px 40px rgba(27, 22, 168, 0.15);
-      transform: translateY(-5px);
-    }
-
-    .panel-header {
-      display: flex;
-      align-items: center;
-      gap: 15px;
-      margin-bottom: 30px;
-      padding-bottom: 20px;
-      border-bottom: 2px solid rgba(27, 22, 168, 0.3);
-    }
-
-    .panel-header i {
-      font-size: 1.8rem;
-      color: #1B16A8;
-    }
-
-    .panel-header h2 {
-      font-size: 1.8rem;
-      color: #1B16A8;
-      margin: 0;
-      font-weight: 700;
-    }
-
-    .experience ul {
-      list-style: none;
-      padding: 0;
-    }
-
-    .experience li {
-      margin-bottom: 30px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid rgba(27, 22, 168, 0.1);
-    }
-
-    .experience li:last-child {
-      margin-bottom: 0;
-      padding-bottom: 0;
-      border-bottom: none;
-    }
-
-    .experience h3 {
-      font-size: 1.2rem;
-      color: #1B16A8;
-      margin: 0 0 8px 0;
-      font-weight: 700;
-    }
-
-    .company {
-      color: #7C3AED;
-      font-weight: 600;
-      font-size: 0.95rem;
-      margin: 5px 0;
-    }
-
-    .duration {
-      color: #999;
-      font-size: 0.9rem;
-      margin: 8px 0 12px 0;
-    }
-
-    .duration i {
-      margin-right: 5px;
-    }
-
-    .description {
-      color: #ddd;
-      line-height: 1.8;
-      font-size: 0.95rem;
-    }
-
-    .skills-preview {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 25px;
-      margin: 40px 0;
-    }
-
-    .skill-category {
-      background: linear-gradient(135deg, rgba(27, 22, 168, 0.15) 0%, rgba(124, 58, 237, 0.05) 100%);
-      border: 1px solid rgba(27, 22, 168, 0.2);
-      border-radius: 12px;
-      padding: 25px;
-      transition: all 0.3s ease;
-    }
-
-    .skill-category:hover {
-      border-color: rgba(27, 22, 168, 0.4);
-      box-shadow: 0 8px 25px rgba(27, 22, 168, 0.1);
-      transform: translateY(-3px);
-    }
-
-    .skill-category h3 {
-      color: #1B16A8;
-      font-size: 1.1rem;
-      margin-bottom: 10px;
-      font-weight: 700;
-    }
-
-    .skill-category p {
-      color: #aaa;
-      font-size: 0.9rem;
-      line-height: 1.6;
-      margin: 0;
-    }
-
-    @media (max-width: 768px) {
-      .page-hero {
-        padding: 50px 15px;
-        margin-top: 80px;
-      }
-
-      .page-hero-content h1 {
-        font-size: 1.8rem;
-        margin-bottom: 10px;
-      }
-
-      .page-hero-content p {
-        font-size: 0.95rem;
-      }
-
-      .experience-grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
-        margin: 40px 0;
-      }
-
-      .experience-panel {
-        padding: 25px;
-      }
-    }
-  </style>
 </body>
 </html>
