@@ -1,172 +1,127 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Dominic Martinez — documentary-minded photographer and cinematographer (Full Sail) and WGU Computer Science student, based in Myrtle Beach, SC and available worldwide." />
-  <meta name="author" content="Dominic Martinez" />
-  <meta property="og:title" content="Dominic Martinez | Photographer & Cinematographer · Myrtle Beach, SC" />
-  <meta property="og:description" content="Dominic Martinez — documentary-minded photographer and cinematographer (Full Sail) and WGU Computer Science student, based in Myrtle Beach, SC and available worldwide." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://itwasdom.com/image/headshot-web.svg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <title>Dominic Martinez | Photographer & Cinematographer · Myrtle Beach, SC</title>
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" />
-  <link rel="stylesheet" href="/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12120f">
+  <meta name="description" content="Selected photography and motion by Dominic Martinez. Portraiture, documentary work, places and visual storytelling.">
+  <meta property="og:title" content="itwasdom. — Dominic Martinez">
+  <meta property="og:description" content="Photography, motion and visual stories. Selected work by Dominic Martinez.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://itwasdom.com/assets/gallery/303.webp">
+  <link rel="canonical" href="https://itwasdom.com/">
+  <title>itwasdom. | Dominic Martinez — Photography & Motion</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./portfolio-data.js" defer></script>
+  <script src="./portfolio.js" defer></script>
 </head>
-<body>
+<body class="feed-page" data-root="./">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="/">itwasdom</a>
-      <nav aria-label="Primary">
-        <ul class="nav-links">
-          <li><a href="/#work">Work</a></li>
-          <li><a href="/services/">Services</a></li>
-          <li><a href="/#about">About</a></li>
-          <li><a class="nav-ig" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">@itwasdom ↗</a></li>
-        </ul>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="#top" aria-label="itwasdom home">itwasdom<span>.</span></a>
+      <span class="masthead-label">A visual archive by Dominic Martinez</span>
+      <nav aria-label="Main navigation" class="nav">
+        <a href="#work" data-feed-nav="all">Work</a><a href="#motion" data-feed-nav="film">Motion</a><a href="#about">About</a><a href="./services/index.html">Services</a>
       </nav>
+      <a class="nav-contact" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Get in touch <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main id="main">
-
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Based in Myrtle Beach, SC · Available Worldwide</p>
-          <h1>Dominic Martinez</h1>
-          <p class="subhead">Documentary-minded photographer and cinematographer (Full Sail) telling visual stories wherever the work leads—plus building in code as a WGU CS student.</p>
-          <div class="actions">
-            <a class="btn btn-accent" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Follow @itwasdom ↗</a>
-            <a class="btn btn-ghost" href="#work">Selected Work ↓</a>
-          </div>
-        </div>
-        <div class="hero-frame">
-          <img src="/image/headshot-web.svg" alt="Portrait of Dominic Martinez" width="600" height="900" />
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <p class="eyebrow">Selected Work</p>
-        <h2 id="work-title">Portraits, places, and <em>real moments</em></h2>
-
-        <div class="beat" id="portraits">
-          <div class="beat-head">
-            <h3>Portraits</h3>
-            <a class="tag" href="/services/portraits/">Portrait sessions →</a>
-          </div>
-          <div class="grid grid-3">
-        <a class="tile ratio-4x5" href="/image/portfolio/smiling-boy.svg" data-lightbox data-full="/image/portfolio/smiling-boy.svg" data-caption="Portrait · Smiling Boy">
-          <img src="/image/portfolio/smiling-boy.svg" alt="Portrait of a smiling child in a winter coat" loading="lazy" />
-          <span class="tile-tag tag">Portrait</span>
-        </a>
-        <a class="tile ratio-4x5" href="/image/portfolio/gorgeous-cat.svg" data-lightbox data-full="/image/portfolio/gorgeous-cat.svg" data-caption="Portrait · Gorgeous Cat">
-          <img src="/image/portfolio/gorgeous-cat.svg" alt="Black and white portrait of a cat reflected on a glass table" loading="lazy" />
-          <span class="tile-tag tag">Portrait</span>
-        </a>
-        <div class="tile placeholder ratio-4x5" role="img" aria-label="Portrait · 03 — Awaiting Export"><span>Portrait · 03 — Awaiting Export</span></div>
-          </div>
-        </div>
-
-        <div class="beat" id="real-estate">
-          <div class="beat-head">
-            <h3>Real Estate</h3>
-            <a class="tag" href="/services/real-estate/">Real estate photography →</a>
-          </div>
-          <div class="grid grid-2">
-        <div class="tile placeholder ratio-16x9" role="img" aria-label="Real Estate · 01 — Awaiting Export"><span>Real Estate · 01 — Awaiting Export</span></div>
-        <div class="tile placeholder ratio-16x9" role="img" aria-label="Real Estate · 02 — Awaiting Export"><span>Real Estate · 02 — Awaiting Export</span></div>
-          </div>
-        </div>
-
-        <div class="beat" id="documentary">
-          <div class="beat-head">
-            <h3>Documentary</h3>
-            <a class="tag" href="/services/documentary/">Documentary work →</a>
-          </div>
-          <div class="grid grid-doc">
-        <a class="tile ratio-4x5" href="/image/portfolio/the-alamo.svg" data-lightbox data-full="/image/portfolio/the-alamo.svg" data-caption="Documentary · The Alamo">
-          <img src="/image/portfolio/the-alamo.svg" alt="The Alamo mission facade framed by trees under a blue sky" loading="lazy" />
-          <span class="tile-tag tag">Documentary</span>
-        </a>
-        <a class="tile ratio-4x5" href="/image/portfolio/la-antorcha.svg" data-lightbox data-full="/image/portfolio/la-antorcha.svg" data-caption="Documentary · La Antorcha">
-          <img src="/image/portfolio/la-antorcha.svg" alt="The red La Antorcha sculpture against a pale sky" loading="lazy" />
-          <span class="tile-tag tag">Documentary</span>
-        </a>
-        <div class="tile placeholder ratio-16x9" role="img" aria-label="Documentary · 03 — Awaiting Export"><span>Documentary · 03 — Awaiting Export</span></div>
-          </div>
+<div class="timeline-layout" id="top">
+  <aside class="profile-rail" aria-label="About Dominic Martinez">
+    <a class="profile-emblem" href="./index.html" aria-label="itwasdom home"><img src="./assets/profile/headshot.webp" alt="Portrait of Dominic Martinez" width="256" height="256"></a>
+    <div class="profile-heading">
+      <p class="eyebrow"><span class="status-dot"></span> Photography &amp; film</p>
+      <h1 class="profile-name">Dominic<br>Martinez<span>.</span></h1>
+      <p class="profile-handle">@itwasdom</p>
+    </div>
+    <p class="profile-bio">A documentary eye. Stills, motion, and stories drawn from people, places and the moments in between.</p>
+    <p class="profile-location"><span aria-hidden="true">⌖</span> Myrtle Beach, South Carolina</p>
+    <dl class="profile-stats" aria-label="Curated portfolio totals">
+      <div><dt id="profile-photos">—</dt><dd>Stills</dd></div>
+      <div><dt id="profile-films">—</dt><dd>Films</dd></div>
+    </dl>
+    <div class="profile-actions">
+      <a href="https://instagram.com/itwasdom" class="profile-primary" target="_blank" rel="noopener noreferrer">Contact <span aria-hidden="true">↗</span></a>
+      <a href="./about/index.html" class="profile-secondary">About me</a>
+    </div>
+    <div class="rail-links">
+      <a href="./services/index.html">Services &amp; pricing <span aria-hidden="true">↗</span></a>
+      <a href="mailto:itwasdom@gmail.com">Email <span aria-hidden="true">↗</span></a>
+      <a href="https://www.youtube.com/@itwasdom" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="rail-signoff">An archive of seeing things differently.</p>
+  </aside>
+  <section class="timeline" id="work" aria-labelledby="feed-title">
+    <div class="timeline-header" id="archive">
+      <div class="timeline-heading">
+        <div><p class="eyebrow"><span class="status-dot"></span> The creative archive</p><h2 id="feed-title">Selected <em>work.</em></h2></div>
+        <div class="view-switch" role="group" aria-label="Portfolio layout">
+          <button type="button" data-feed-layout="feed" aria-pressed="true" title="Feed layout"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="2.5" width="14" height="6" rx="1.2"/><rect x="3" y="11.5" width="14" height="6" rx="1.2"/></svg><span>Feed</span></button>
+          <button type="button" data-feed-layout="grid" aria-pressed="false" title="Grid layout"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="6" height="6" rx=".9"/><rect x="11.5" y="2.5" width="6" height="6" rx=".9"/><rect x="2.5" y="11.5" width="6" height="6" rx=".9"/><rect x="11.5" y="11.5" width="6" height="6" rx=".9"/></svg><span>Grid</span></button>
         </div>
       </div>
-    </section>
-
-    <section class="ig-band section" aria-labelledby="ig-band-title">
-      <div class="container">
-        <div>
-          <p class="eyebrow">Instagram · @itwasdom</p>
-          <h2 id="ig-band-title">See the latest work on Instagram</h2>
-          <p>New photography and visual stories, posted as they happen.</p>
-        </div>
-        <a class="btn btn-accent" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Follow @itwasdom ↗</a>
+      <span id="motion" class="feed-anchor" aria-hidden="true"></span>
+      <div class="timeline-filters" id="feed-filters" role="group" aria-label="Filter portfolio"></div>
+      <div class="timeline-meta">
+        <p id="feed-count" role="status" aria-live="polite"></p>
+        <p class="autoplay-label"><span class="status-dot"></span> <span id="autoplay-state">Motion plays as you scroll</span></p>
       </div>
-    </section>
-
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
+    </div>
+    <div id="portfolio-feed" class="portfolio-feed" data-layout="feed" aria-label="Portfolio feed"></div>
+    <noscript><p>Enable JavaScript to browse the portfolio.</p></noscript>
+    <button id="feed-more" class="button outline feed-more" type="button" hidden>See more work <span aria-hidden="true">↓</span></button>
+  </section>
+</div>
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="about-grid">
+        <div class="about-visual about-brand" aria-label="ITWASDOM brand mark"><span class="about-brand-mark" aria-hidden="true">dm<span>.</span></span><span class="about-brand-note">itwasdom / visual archive</span></div>
         <div class="about-copy">
-          <p class="eyebrow">About</p>
-          <h2 id="about-title">Visual stories, <em>wherever the work leads</em></h2>
-          <p style="margin-top: 24px;">I'm <strong>Dominic Martinez</strong>, a photographer and cinematographer trained in Digital Cinematography at Full Sail University. I make documentary-minded images: portraits, places, and the unscripted moments in between.</p>
-          <p>My home base is <strong>Myrtle Beach, SC</strong>, and I'm available for projects worldwide. For the latest work, follow along on <a href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Instagram @itwasdom</a>.</p>
+          <p class="eyebrow"><span class="status-dot"></span> Behind the camera</p>
+          <h2 id="about-title">I'm <em>Dom.</em></h2>
+          <p class="about-lead">A photographer and cinematographer with a documentary eye and an interest in the way ordinary moments become extraordinary images.</p>
+          <p>My creative background includes film and video study at Full Sail University. Based in the Myrtle Beach area, I work across still and moving images, drawn to real people, the places we inhabit, and the texture of everyday life.</p>
+          <p>I'm also preparing for a computer science degree at WGU, exploring where technology and creative storytelling can meet.</p>
+          <a href="https://instagram.com/itwasdom" class="text-link" target="_blank" rel="noopener noreferrer">More of my work on Instagram <span aria-hidden="true">↗</span></a>
         </div>
-        <aside class="cs-card" aria-labelledby="cs-title">
-          <p class="eyebrow" style="margin: 0;">WGU · B.S. Computer Science</p>
-          <h3 id="cs-title">Building in code</h3>
-          <p>Alongside photography, I'm studying Computer Science at Western Governors University. A few things I've built:</p>
-          <ul class="project-list">
-            <li>
-              <a class="project-row" href="https://github.com/ItwasDom/T.I.M---Time-is-Money" target="_blank" rel="noopener noreferrer">
-                <span class="meta">Swift · iOS</span>
-                <span class="row-title"><span>SecondWorth</span><span aria-hidden="true">↗</span></span>
-                <span class="row-desc">An iOS app built in Swift as part of my CS work.</span>
-              </a>
-            </li>
-            <li>
-              <a class="project-row" href="https://github.com/ItwasDom/itwasdom.github.io" target="_blank" rel="noopener noreferrer">
-                <span class="meta">HTML · CSS · GitHub Pages</span>
-                <span class="row-title"><span>itwasdom.com</span><span aria-hidden="true">↗</span></span>
-                <span class="row-desc">This site: a hand-built static portfolio with no frameworks or backend.</span>
-              </a>
-            </li>
-            <li>
-              <div class="project-row">
-                <span class="meta">In progress</span>
-                <span class="row-title"><span>More projects coming soon</span></span>
-                <span class="row-desc">New coursework and personal projects will be added here.</span>
-              </div>
-            </li>
-          </ul>
-        </aside>
       </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="section-header">
+        <div><p class="eyebrow"><span class="status-dot"></span> Work with me</p><h2 id="services-title">Good stories<br>start <em>here.</em></h2></div>
+        <p class="section-description">Interested in working together? Tell me about your project, what you want it to feel like and the story you want to tell.</p>
+      </div>
+      <div class="services-list">
+        <a href="./services/portraits/index.html" class="service-row"><span class="service-index">01</span><span><strong>Portraits</strong><small>People, character and connection.</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+        <a href="./services/real-estate/index.html" class="service-row"><span class="service-index">02</span><span><strong>Real estate &amp; spaces</strong><small>Interiors, exteriors and architectural detail.</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+        <a href="./services/documentary/index.html" class="service-row"><span class="service-index">03</span><span><strong>Documentary &amp; motion</strong><small>Real stories, moments and places.</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow"><span class="status-dot"></span> Let's make something</p>
+      <h2 id="contact-title">Have a story<br>to <em>tell?</em></h2>
+      <a class="button button-dark" href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Message @itwasdom <span aria-hidden="true">↗</span></a>
+      <p>Project inquiries &amp; creative collaboration · <a href="mailto:itwasdom@gmail.com" style="text-decoration:underline">itwasdom@gmail.com</a></p>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 Dominic Martinez · Based in Myrtle Beach, SC · Available Worldwide</p>
-      <ul class="footer-links">
-        <li><a href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-        <li><a href="https://github.com/ItwasDom" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-      </ul>
-    </div>
+  <footer class="footer">
+    <a class="wordmark" href="#top">itwasdom<span>.</span></a>
+    <p>Dominic Martinez · Myrtle Beach, SC · © <span data-year>2026</span></p>
+    <div><a href="https://instagram.com/itwasdom" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.youtube.com/@itwasdom" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="https://github.com/ItwasDom" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#top">Back to top ↑</a></div>
   </footer>
-  <script src="/assets/js/lightbox.js" defer></script>
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-frame">
+      <div class="lightbox-top"><span class="lightbox-index" id="lightbox-index"></span><button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">Close <span aria-hidden="true">×</span></button></div>
+      <div class="lightbox-main">
+        <button class="lightbox-nav" id="lightbox-prev" aria-label="Previous media">←</button>
+        <div class="lightbox-media" id="lightbox-media"></div>
+        <button class="lightbox-nav" id="lightbox-next" aria-label="Next media">→</button>
+      </div>
+      <div class="lightbox-caption"><h2 id="lightbox-title"></h2><p id="lightbox-detail"></p></div>
+    </div>
+  </dialog>
 </body>
 </html>
